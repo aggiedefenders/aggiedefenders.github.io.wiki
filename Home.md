@@ -8,7 +8,7 @@ For first time users please follow the steps listed below:
 
 https://nodejs.org/en/download/
 
-**Node.Js Guide on windows: **
+**Node.Js Guide on windows:**
 http://blog.gvm-it.eu/post/20404719601/getting-started-with-nodejs-on-windows
 
 
@@ -32,6 +32,7 @@ http://blog.gvm-it.eu/post/20404719601/getting-started-with-nodejs-on-windows
 $ git checkout -b [name_of_your_new_branch]
 
 **Change to branch**
+<br>
 $ git checkout [name_of_your_new_branch]
 Push the branch on github 
 git push origin [name_of_your_new_branch]
