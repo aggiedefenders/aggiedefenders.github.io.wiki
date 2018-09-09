@@ -1,6 +1,6 @@
 Welcome to the aggiedefenders.github.io wiki!
 
-Site was built with React JS. 
+The site was built with React JS. 
 
 For first time users please follow the steps listed below:
 
@@ -38,3 +38,10 @@ Push the branch on github
 git push origin [name_of_your_new_branch]
 Type ‘git status’ to verify  branch status 
 
+Listed Below are guides on using React JS
+
+https://ihatetomatoes.net/react-tutorial-for-beginners/
+
+https://medium.freecodecamp.org/all-the-fundamental-react-js-concepts-jammed-into-this-single-medium-article-c83f9b53eac2
+
+https://medium.com/@krissanawat/create-a-simple-calculator-app-in-react-742022250d8f
