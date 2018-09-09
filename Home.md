@@ -31,7 +31,7 @@ http://blog.gvm-it.eu/post/20404719601/getting-started-with-nodejs-on-windows
 4. Create the branch on your local computer 
 $ git checkout -b [name_of_your_new_branch]
 
-**Change to branch **
+**Change to branch**
 $ git checkout [name_of_your_new_branch]
 Push the branch on github 
 git push origin [name_of_your_new_branch]
